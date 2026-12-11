@@ -1,0 +1,59 @@
+{
+  "name": "new-england-power-sheds-2025",
+  "title": "New England Power Sheds & Home Heating Dataset (2025)",
+  "description": "Municipality-level dataset covering all 1,528 New England cities, towns, and plantations (CT, MA, ME, NH, RI, VT) with primary electric utility, municipal light plant flag, U.S. EIA Form EIA-861 residential electricity rates, ISO-NE vs. NMISA grid balancing authority, and U.S. Census ACS 2020-2024 Table B25040 home heating fuel shares.",
+  "version": "2025.1",
+  "homepage": "https://newenglandtownwatch.com/guides/the-two-mile-electric-cliff",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Energy Information Administration (EIA) Form EIA-861 & EIA-861S",
+      "path": "https://www.eia.gov/electricity/data/eia861/"
+    },
+    {
+      "title": "U.S. Census Bureau ACS 2020-2024 5-Year Estimates, Table B25040 (House Heating Fuel)",
+      "path": "https://data.census.gov/"
+    },
+    {
+      "title": "New England Town Watch — Full Primary Sources & Methodology",
+      "path": "https://newenglandtownwatch.com/sources#power-sheds"
+    }
+  ],
+  "resources": [
+    {
+      "name": "new-england-power-sheds-2025",
+      "path": "new-england-power-sheds-2025.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "state", "type": "string", "description": "Two-letter New England state abbreviation (CT, MA, ME, NH, RI, VT)" },
+          { "name": "town", "type": "string", "description": "Official municipality or plantation name" },
+          { "name": "county", "type": "string", "description": "County or planning region name" },
+          { "name": "key", "type": "string", "description": "Canonical New England Town Watch town key ({state}/{slug})" },
+          { "name": "electric_utility", "type": "string", "description": "Primary electric distribution utility serving the municipality" },
+          { "name": "ownership", "type": "string", "description": "Utility ownership class: iou, municipal, or coop" },
+          { "name": "has_municipal_light_plant", "type": "string", "description": "yes if served in whole or in part by a municipal light plant, else no" },
+          { "name": "cents_per_kwh", "type": "number", "description": "Average residential bundled electricity rate in cents per kWh (EIA-861/861S)" },
+          { "name": "rate_year", "type": "integer", "description": "EIA-861 filing year (2025; 2024 final fallback for Eversource NSTAR Electric MA)" },
+          { "name": "rate_basis", "type": "string", "description": "residential-bundled (EIA-861) or all-sector-861s (small municipal EIA-861S)" },
+          { "name": "grid", "type": "string", "description": "Regional grid balancing authority: ISO-NE or NMISA (New Brunswick / Canada)" },
+          { "name": "load_zone", "type": "string", "description": "Wholesale load zone (NEMA, WCMA, SEMA, CT, NH, RI, VT, ME, NMISA)" },
+          { "name": "occupied_housing_units", "type": "integer", "description": "Occupied housing units (Census ACS 2020-2024 Table B25040)" },
+          { "name": "piped_gas_pct", "type": "number", "description": "Share of occupied housing units heated by utility piped natural gas (%)" },
+          { "name": "fuel_oil_pct", "type": "number", "description": "Share of occupied housing units heated by fuel oil or kerosene (%)" },
+          { "name": "propane_pct", "type": "number", "description": "Share of occupied housing units heated by bottled, tank, or LP gas (%)" },
+          { "name": "electric_heat_pct", "type": "number", "description": "Share of occupied housing units heated primarily by electricity (%)" },
+          { "name": "wood_pct", "type": "number", "description": "Share of occupied housing units heated primarily by wood (%)" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "New England Power Sheds & Home Heating Dataset (2025)"
+message: "If you use this dataset in an article, analysis, or notebook, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: Waldman
+    given-names: Karl
+version: "2025.1"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://newenglandtownwatch.com/guides/the-two-mile-electric-cliff"
+repository-code: "https://github.com/karlwaldman/newenglandtownwatch-datasets"
+keywords:
+  - new-england
+  - electricity-rates
+  - municipal-light-plants
+  - iso-new-england
+  - nmisa
+  - heating-oil
+  - natural-gas
+  - eia-861
+  - census-acs
+abstract: >-
+  Municipality-level dataset joining all 1,528 New England cities, towns, and
+  plantations (CT, MA, ME, NH, RI, VT) across state electric utility territory
+  rosters, U.S. EIA Form EIA-861 / EIA-861S residential electricity rates,
+  regional power grid balancing authorities (ISO-NE vs. NMISA / New Brunswick),
+  and U.S. Census Bureau ACS 2020-2024 Table B25040 home heating fuel shares.
